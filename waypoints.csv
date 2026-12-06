@@ -1,0 +1,12 @@
+name,x_mm,y_mm,tcp_z_mm,tool_yaw_deg,purpose
+Camera-clear park,190,0,160,0,Inspection clearance target
+Pick approach GOOD,275,0,160,90,Approach after turntable index
+Pick GOOD,275,0,54.5,90,Grip at part midheight
+Pick approach REJECT,275,0,160,0,Approach with turntable at zero
+Pick REJECT,275,0,54.5,0,Grip at part midheight
+GOOD transfer via,190,0,160,90,Keep orientation while carrying
+REJECT transfer via,190,0,160,0,Transfer without part rotation
+GOOD drop approach,180,235,160,90,Vertical approach
+GOOD release,180,235,95,90,Release above tote rim
+REJECT drop approach,180,-235,160,0,Vertical approach
+REJECT release,180,-235,95,0,Release above tote rim
