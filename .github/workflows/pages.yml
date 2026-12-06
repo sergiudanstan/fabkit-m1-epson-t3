@@ -17,8 +17,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - run: node test.mjs
@@ -31,9 +31,9 @@ jobs:
           curl --retry 4 -fsSL "https://github.com/${GITHUB_REPOSITORY}/releases/download/cad-v1/fabkit-modules.glb" -o _site/assets/fabkit-modules.glb
           (cd _site/assets && sha256sum --check ../../cad-assets.sha256)
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - name: Deploy Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
